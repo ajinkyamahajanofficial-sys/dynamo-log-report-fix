@@ -1,0 +1,5 @@
+Skipping image OS validation for hb__ba3005b21d38794da6e206bf3aca15f4: docker inspect returned 1
+Collecting main service artifacts
+Trial log-report__mX5JX3E failed: No reward file found at jobs\2026-07-21__17-57-11\log-report__mX5JX3E\verifier\reward.txt or jobs\2026-07-21__17-57-11\log-report__mX5JX3E\verifier\reward.json
+Exception RewardFileNotFoundError is in exclude_exceptions, not retrying
+Not retrying trial because the exception is not in include_exceptions or the maximum number of retries has been reached
